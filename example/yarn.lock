@@ -84,10 +84,10 @@
     "@jridgewell/resolve-uri" "^3.0.3"
     "@jridgewell/sourcemap-codec" "^1.4.10"
 
-"@jup-ag/referral-sdk@0.1.6":
-  version "0.1.6"
-  resolved "https://registry.yarnpkg.com/@jup-ag/referral-sdk/-/referral-sdk-0.1.6.tgz#e53ce1e8be0f20648fc3360d48870f963be81445"
-  integrity sha512-jFxQoryOnn7xJLTkkp8SGlXB00vspkzOXywhg+uwDuFU2YhInaYWB43hxlkjv1ztt4BlLCkmYlB9ni27wSx0BQ==
+"@jup-ag/referral-sdk@0.1.7":
+  version "0.1.7"
+  resolved "https://registry.yarnpkg.com/@jup-ag/referral-sdk/-/referral-sdk-0.1.7.tgz#c3e172e2b5e127d26a7b103bb2b6aa04679edaa1"
+  integrity sha512-Y+JdmeyTW6NkgbTUADHdGFVAtyKRnKTGjW0+aDehDHBR4m+xEV3l8cblQsNvRqkHmy6CySNm/nDE7btHKO75SA==
   dependencies:
     "@coral-xyz/anchor" "0.28.1-beta.2"
     "@solana/spl-token" "0.3.8"
@@ -133,9 +133,9 @@
     buffer "^6.0.3"
 
 "@solana/web3.js@^1.32.0", "@solana/web3.js@^1.68.0", "@solana/web3.js@^1.77.3":
-  version "1.88.0"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-1.88.0.tgz#24e1482f63ac54914430b4ce5ab36eaf433ecdb8"
-  integrity sha512-E4BdfB0HZpb66OPFhIzPApNE2tG75Mc6XKIoeymUkx/IV+USSYuxDX29sjgE/KGNYxggrOf4YuYnRMI6UiPL8w==
+  version "1.88.1"
+  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-1.88.1.tgz#c439084a22033b823b1212418900c88d1f57363a"
+  integrity sha512-X9SSARo0wGxvEf0YIK/1JO3bH4uTShn2m5rTFpRRVG4soZyOy0Lz9xtQKAIMP/KqKCc4iYiA/7fU4V6GCB72wg==
   dependencies:
     "@babel/runtime" "^7.23.4"
     "@noble/curves" "^1.2.0"

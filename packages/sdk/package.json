@@ -17,13 +17,13 @@
   "license": "ISC",
   "devDependencies": {
     "@types/lodash": "^4.14.197",
-    "tsup": "^7.2.0",
+    "tsup": "^8.3.5",
     "typescript": "5.1.6"
   },
   "dependencies": {
     "@coral-xyz/anchor": "0.28.1-beta.2",
     "@solana/spl-token": "0.3.8",
-    "@solana/web3.js": "^1.77.3",
-    "lodash": "^4.17.21"
+    "@solana/web3.js": "^1.77.4",
+    "lodash": "^4.17.23"
   }
 }
