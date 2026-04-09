@@ -30,7 +30,7 @@ pub fn claim(ctx: Context<Claim>) -> Result<()> {
     if referral_amount > 0 {
         transfer_checked(
             CpiContext::new_with_signer(
-                accounts.token_program.to_account_info(),
+                accounts.token_program.key(),
                 TransferChecked {
                     from: accounts.referral_token_account.to_account_info(),
                     mint: accounts.mint.to_account_info(),
@@ -47,7 +47,7 @@ pub fn claim(ctx: Context<Claim>) -> Result<()> {
     if project_amount > 0 {
         transfer_checked(
             CpiContext::new_with_signer(
-                accounts.token_program.to_account_info(),
+                accounts.token_program.key(),
                 TransferChecked {
                     from: accounts.referral_token_account.to_account_info(),
                     mint: accounts.mint.to_account_info(),

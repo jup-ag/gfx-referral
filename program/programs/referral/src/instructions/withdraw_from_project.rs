@@ -16,7 +16,7 @@ pub fn withdraw_from_project(
 
     system_program::transfer(
         CpiContext::new_with_signer(
-            ctx.accounts.system_program.to_account_info(),
+            ctx.accounts.system_program.key(),
             system_program::Transfer {
                 from: ctx.accounts.project_authority.to_account_info(),
                 to: ctx.accounts.admin.to_account_info(),

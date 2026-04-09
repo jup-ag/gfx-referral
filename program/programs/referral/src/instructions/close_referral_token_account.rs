@@ -10,7 +10,7 @@ pub fn close_referral_token_account(ctx: Context<CloseReferralTokenAccount>) -> 
     let signer_seeds: &[&[&[u8]]] = &[&[PROJECT_SEED, ctx.accounts.project.base.as_ref(), &[bump]]];
 
     close_account(CpiContext::new_with_signer(
-        ctx.accounts.token_program.to_account_info(),
+        ctx.accounts.token_program.key(),
         CloseAccount {
             account: ctx.accounts.referral_token_account.to_account_info(),
             destination: ctx.accounts.partner.to_account_info(),

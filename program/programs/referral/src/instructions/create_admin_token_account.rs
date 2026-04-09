@@ -12,7 +12,7 @@ pub fn create_admin_token_account(ctx: Context<CreateAdminTokenAccount>) -> Resu
     let signer_seeds: &[&[&[u8]]] = &[&[PROJECT_AUTHORITY_SEED, project.base.as_ref(), &[bump]]];
 
     associated_token::create_idempotent(CpiContext::new_with_signer(
-        ctx.accounts.associated_token_program.to_account_info(),
+        ctx.accounts.associated_token_program.key(),
         associated_token::Create {
             associated_token: ctx.accounts.project_admin_token_account.to_account_info(),
             authority: ctx.accounts.admin.to_account_info(),
